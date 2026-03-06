@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Bash(npm install)",
+      "Bash(npm run build)",
+      "Bash(wc -l d:/github/Whiteboard/src/App.tsx d:/github/Whiteboard/src/hooks/*.ts d:/github/Whiteboard/src/components/ConnectionLine.tsx d:/github/Whiteboard/src/components/LabelEditor.tsx d:/github/Whiteboard/src/components/ZoomControls.tsx)"
+    ],
+    "additionalDirectories": [
+      "D:\\github\\Whiteboard"
+    ]
+  }
+}
